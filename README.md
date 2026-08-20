@@ -149,8 +149,8 @@
   <h3>Connect</h3>
   
   <p align="center">
-    <a href="https://github.com/zerubabelalpha">
-      <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <a href="https://t.me/zerubabel_g">
+      <img src="https://img.shields.io/badge/Contact_Me_on_Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
     </a>
     <a href="https://www.linkedin.com/in/zerubabelfasika/">
       <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
